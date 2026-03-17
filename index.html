@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>registration form</title>
+    <style>
+        body {
+
+            background-color: lavenderblush;
+            margin: 0;
+            padding: 0;
+            font-family: 'Times New Roman', Times, serif;
+
+        }
+        header h1 { 
+            background-color: rgb(255, 186, 196);
+            color:beige;
+            padding: 1em;
+            text-align: center;
+            height: 10px;
+
+        }
+
+        main{
+            padding: 2em;
+
+        }
+        form{
+            width: 50%;
+            margin: auto;
+            background-color: lavenderblush;
+            padding: 20px;
+            border: 2px solid black ;
+            border-radius: 10px;
+            box-shadow: 0, 0 10px, rgb(red, rgb(151, 210, 151), blue);
+        }
+        input,textarea,select{
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 20px;
+            border: 1px solid ;
+
+        }
+        button[type="submit"]{
+            margin-left: 30px;
+            background-color: rgb(17, 196, 44);
+            color: rgb(255, 255, 255);
+            padding: 10px 20px;
+            border: 0px,solid pink;
+            cursor: pointer;
+            text-align: center;
+
+        }
+
+        button[type="reset"] {
+            margin-left: 20px;
+            background-color: rgb(243, 14, 14);
+            color: floralwhite;
+            padding: 10px 20px ;
+            border: 0px,solid pink;
+            cursor: pointer;
+            text-align: center;
+
+
+
+        }
+
+    </style>
+
+
+</head>
+<body>
+
+
+     <header>
+ <h1>Registration form</h1>
+  </header>
+  <main>
+
+<form action="">
+<label for="name">Full Name</label>
+<input  type="text" id="name" name="name" required><br>
+<br>
+<label for="email">Email</label>
+<input  type="text" id="email" name="email" required><br>
+<br>
+<label for="phone number">Phone number</label>
+<input  type="text" id="phone number" name="phone number" required><br>
+<br>
+<label for="gender">Gender :</label>
+<select id="gender" name="gender">
+<option value="MALE">MALE</option>
+<option value="FEMALE">FEMALE</option>
+<option value="OTHER">OTHER</option><br>
+
+<br>
+
+</select>
+<br><br>
+<label for="COUNTRY">COUNTRY :</label>
+<select id="COUNTRY" name="COUNTRY">
+<option value="AMERICA">AMERICA</option>
+<option value="INDIA">INDIA</option>
+<option value="NEPAL">NEPAL</option><br>
+
+
+</select><br>
+
+</select>
+<br>
+<label for="SATE">STATE :</label>
+<select id="STATE" name="STATE">
+<option value="HARYANA">HARYANA</option>
+<option value="BIHAR">BIHAR</option>
+<option value="RAJASTHAN">RAJASTHAN</option>
+<option value="Delhi">Delhi</option><br>
+<br><br>
+
+</select>
+<br><br>
+<button type="submit">Submit</button>
+<button type="reset">Reset</button>
+
+</form>
+  </main>
+   
+
+
+        
+
+
+
+
+    
+</body>
+</html>
